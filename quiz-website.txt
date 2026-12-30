@@ -1,0 +1,22 @@
+quiz-website/
+│
+├── index.html
+│
+├── pages/
+│   ├── quiz.html
+│   └── result.html
+│
+├── css/
+│   ├── style.css
+│   ├── quiz.css
+│   └── result.css
+│
+├── js/
+│   ├── questions.js
+│   ├── main.js
+│   ├── quiz.js
+│   └── result.js
+│
+└── assets/
+    └── images/
+        └── logo.png

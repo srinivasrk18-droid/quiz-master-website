@@ -1,0 +1,64 @@
+.result-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+
+.result-card {
+    background: white;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+.trophy {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.result-card h1 {
+    margin-bottom: 10px;
+}
+
+.result-card p {
+    color: #777;
+    margin: 12px 0;
+}
+
+.score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 8px solid #6254e7;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-circle h2 {
+    font-size: 35px;
+    color: #6254e7;
+}
+
+.score-circle span {
+    color: #777;
+    font-size: 13px;
+}
+
+.result-card .primary-btn,
+.result-card .secondary-btn {
+    margin: 15px 5px 0;
+}
+
+@media (max-width: 500px) {
+    .result-card {
+        padding: 25px 15px;
+    }
+}

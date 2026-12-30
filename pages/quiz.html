@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | QuizMaster</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>QuizMaster</h2>
+        <a href="../index.html">Exit Quiz</a>
+    </nav>
+
+    <main class="quiz-container">
+
+        <div class="quiz-header">
+            <h2>General Knowledge Quiz</h2>
+            <div class="timer">⏱ <span id="timer">10:00</span></div>
+        </div>
+
+        <div class="progress-info">
+            <span id="question-count">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress"></div>
+        </div>
+
+        <div class="question-card">
+            <h3 id="question">Loading question...</h3>
+
+            <div id="options" class="options"></div>
+        </div>
+
+        <div class="quiz-buttons">
+            <button id="prev-btn" class="secondary-btn">
+                Previous
+            </button>
+
+            <button id="next-btn" class="primary-btn">
+                Next →
+            </button>
+        </div>
+
+    </main>
+
+    <script src="../js/questions.js"></script>
+    <script src="../js/quiz.js"></script>
+
+</body>
+</html>
